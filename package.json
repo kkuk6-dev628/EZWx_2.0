@@ -78,7 +78,7 @@
     "leaflet-arc": "^1.0.2",
     "leaflet-responsive-popup": "^1.0.0",
     "leaflet-timedimension": "^1.1.1",
-    "leaflet.markercluster": "^1.5.3",
+    "leaflet.markercluster": "^2.0.0",
     "leaflet.wms": "^0.2.0",
     "lodash.groupby": "^4.6.0",
     "mime": "^4.1.2",
