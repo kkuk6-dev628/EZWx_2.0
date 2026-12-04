@@ -3402,13 +3402,13 @@
     point-in-polygon-hao "^1.1.0"
     tslib "^2.8.1"
 
-"@turf/distance@^7.4.0":
-  version "7.4.0"
-  resolved "https://registry.yarnpkg.com/@turf/distance/-/distance-7.4.0.tgz#7ddbc863f6e510749b60f02780f3c96fb8d2db06"
-  integrity sha512-ODkopQDG1m/U6Mx7OMmShncaCvneomwX3lZY1CDA7x40bhDdTTRYP/n/6LicZVyIO4/oK+aXkov4NOtWYthA2g==
+"@turf/distance@^7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/distance/-/distance-7.5.1.tgz#2b8663d1106cea2c9dd84e288ff12e2f1eea6667"
+  integrity sha512-9iby1nNlycoDhQu48Gn5nEUP2KSdgo7evEKmcJPJ9ZM7aiVADMz4TwFDfrUbJJS7smj16VAzma0eAk+lsvG3Rw==
   dependencies:
-    "@turf/helpers" "7.4.0"
-    "@turf/invariant" "7.4.0"
+    "@turf/helpers" "7.5.1"
+    "@turf/invariant" "7.5.1"
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
@@ -3420,12 +3420,29 @@
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
+"@turf/helpers@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/helpers/-/helpers-7.5.1.tgz#a6474e6160c666c36ef4f45bc3b7e8b52713bc7c"
+  integrity sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==
+  dependencies:
+    "@types/geojson" "^7946.0.10"
+    tslib "^2.8.1"
+
 "@turf/invariant@7.4.0":
   version "7.4.0"
   resolved "https://registry.yarnpkg.com/@turf/invariant/-/invariant-7.4.0.tgz#b96eb3a1965cca126fcf15571058d126cc7a32e2"
   integrity sha512-OAsc3qdNx+tRqzWmMNFMnVlWWACIqnYqIejZKvb2oKkKPYJJrURPXZ6OdrGD58ljJMolLoqwIZGSx3VndaEjxg==
   dependencies:
     "@turf/helpers" "7.4.0"
+    "@types/geojson" "^7946.0.10"
+    tslib "^2.8.1"
+
+"@turf/invariant@7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@turf/invariant/-/invariant-7.5.1.tgz#d80934587f67e313719205f7be94e57c9a9e8a2c"
+  integrity sha512-hN4biSEKqBKLWBY8SvhfXRlP6SK5U8mqpP6L5OxyOaPKcVQPVBduguZTOCW+3w4XHtE3XZDNJJ6rNEEsz7ox+Q==
+  dependencies:
+    "@turf/helpers" "7.5.1"
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
