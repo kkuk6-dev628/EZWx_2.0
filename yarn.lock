@@ -2932,10 +2932,10 @@
   dependencies:
     path-to-regexp "8.4.2"
 
-"@nestjs/testing@^12.7.0":
-  version "12.7.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.7.0.tgz#9fd1924c28213d364b85923dd8a4250e4e0d873d"
-  integrity sha512-B1IAjzzyNY11QUe1R8mKdGCYRm9M/ZNjycbXFAx5cC8RYNQ66S6vviESwpi5/8mGBR+1VCQQTLt+p6OQuKu4sQ==
+"@nestjs/testing@^12.7.3":
+  version "12.7.3"
+  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.7.3.tgz#7b10e186ac82bdbaa2fa9e75727e4bd37e5b0bba"
+  integrity sha512-dZDRdWl8EkHjSr2weTRD6Q4Z/olT+wPFxoPHTb/IjAVgxCxnJroQVYVQQlgOqgLlbzS9ZhRLQgzR1fYJ739mtw==
   dependencies:
     tslib "2.9.1"
 
