@@ -2862,10 +2862,10 @@
     tsconfig-paths "4.2.0"
     typescript "~6.0.2"
 
-"@nestjs/common@^12.7.0":
-  version "12.7.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.0.tgz#27f510166864e46e5f8671a00ddf860df722cb32"
-  integrity sha512-V7EzM69SjClol6kPrnq/u3RlDQoq6aQUN4iWIuqoZQ/CxX9LRrGLyQYPDHCleI2Jts8f2/T7Wph1cU3FQ3/dnQ==
+"@nestjs/common@^12.7.4":
+  version "12.7.4"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.4.tgz#4583467198119df58ab167ced1cdd9b67517bc17"
+  integrity sha512-OFNqo1vixwomOt4TfQU2RPmBWsnduAQvokbe8iRc+FVQkY+GTdaM35aN10VqhkvdlM8TodLJdCCyCZ0Apa21/A==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
