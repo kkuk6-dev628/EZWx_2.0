@@ -2810,10 +2810,10 @@
     glob "13.0.6"
     tslib "^2.8.1"
 
-"@nestjs/axios@^12.0.2":
-  version "12.0.2"
-  resolved "https://registry.yarnpkg.com/@nestjs/axios/-/axios-12.0.2.tgz#f3c492f23991474bd50187867511d1b3d9e85cee"
-  integrity sha512-zBdwBX2N9Q0heK4A4F81p2gjOkzgEPFESCW2nCzKRAh6o68TqMPI/ST3iGHusnviSCijt8xt9qqhBUiPopBxCA==
+"@nestjs/axios@^12.0.3":
+  version "12.0.3"
+  resolved "https://registry.yarnpkg.com/@nestjs/axios/-/axios-12.0.3.tgz#79459acd1cf6182cd1600961a92b2fc09a5ad099"
+  integrity sha512-Oe5J1IXlTEs+8Q+ncCCc1EYCmwcMVrZJ9ksqGV0KHFOBE5hpDPIqANF24cPvIYU5crii/L00tNM/JpuJd+PcDg==
 
 "@nestjs/cli@^12.1.0":
   version "12.1.0"
