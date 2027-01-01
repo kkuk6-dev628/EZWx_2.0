@@ -2882,10 +2882,10 @@
   resolved "https://registry.yarnpkg.com/@nestjs/passport/-/passport-12.0.3.tgz#0a85de53e4f889a7c1a12048ce69d64451d178aa"
   integrity sha512-qMuFnktvTGA/zCLNOWPD5378JIcYs4MdZwaeNKJWoe3I93Ysqbc5x0x270vzDWb7Yvv5lKhmlejSa2kchlELug==
 
-"@nestjs/platform-express@^12.7.6":
-  version "12.7.6"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.7.6.tgz#0c3a8a1fedb1bd7a87b84def32cba7f1dfbd5b6e"
-  integrity sha512-L7Q7sqzJQFUhOlArRkoW46T4Eqk+JZmN3S4Qj9Lca/d+16e8jNIWhIx0+NgypY6dGd76jkoRac6QLYsawCaReA==
+"@nestjs/platform-express@^12.8.0":
+  version "12.8.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.8.0.tgz#78f086ae8e88c789567775d4879175d97b00fcba"
+  integrity sha512-QnCfmhfjcAtXpMg8cov9qoqKv8uyVyFbKhoLlf2olyOvetCPnxzRtzl3LMIO27LM0zly6dd48AtKZ6tJ7P6e3Q==
   dependencies:
     cors "2.8.6"
     express "5.3.0"
